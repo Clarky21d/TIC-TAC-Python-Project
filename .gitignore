@@ -1,0 +1,13 @@
+# Fichiers compilés classiques
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+venv/
+env/
+.env
+
+# Fichiers de l'IDE
+.vscode/
+.idea/
